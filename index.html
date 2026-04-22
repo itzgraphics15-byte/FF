@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mini Royale Arena</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="layout">
+      <section class="hud">
+        <h1>Mini Royale Arena</h1>
+        <p class="subtitle">A lightweight browser battle-royale inspired by FF-style last-player-standing matches.</p>
+        <ul>
+          <li><strong>Move:</strong> WASD / Arrow keys</li>
+          <li><strong>Aim:</strong> Mouse</li>
+          <li><strong>Shoot:</strong> Left click</li>
+          <li><strong>Dash:</strong> Shift</li>
+        </ul>
+        <div class="stats">
+          <div><span>HP</span><strong id="hpValue">100</strong></div>
+          <div><span>Ammo</span><strong id="ammoValue">30</strong></div>
+          <div><span>Players</span><strong id="aliveValue">20</strong></div>
+          <div><span>Zone</span><strong id="zoneValue">1</strong></div>
+        </div>
+        <button id="restartBtn" hidden>Restart Match</button>
+      </section>
+      <section class="arena-wrap">
+        <canvas id="arena" width="960" height="600" aria-label="battle arena"></canvas>
+        <div id="message" class="message"></div>
+      </section>
+    </main>
+
+    <script src="game.js"></script>
+  </body>
+</html>
